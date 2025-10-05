@@ -1,0 +1,131 @@
+/* 🌿 Tổng thể */
+body {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    font-size: 95%;
+    color: #2a2a2a;
+    background: linear-gradient(145deg, #ffdde1, #ffe6eb, #fff8f9); /* dưa hấu mềm mại */
+    margin: 3em auto;
+    width: 460px;
+    padding: 2.5em;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(255, 99, 132, 0.2);
+    border: 2px solid #ff4d6d;
+    position: relative;
+}
+
+/* 🍉 Trang trí thêm hạt dưa nhỏ */
+body::before,
+body::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 12px;
+    background: #2e2e2e;
+    border-radius: 50%;
+    opacity: 0.12;
+}
+body::before {
+    top: 20px;
+    left: 30px;
+    transform: rotate(-15deg);
+}
+body::after {
+    bottom: 30px;
+    right: 40px;
+    transform: rotate(20deg);
+}
+
+/* 🍉 Tiêu đề */
+h1 {
+    font-size: 1.9em;
+    color: #ff4d6d;
+    text-align: center;
+    margin-bottom: 1.2em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 1.3em;
+    color: #2e8b57;
+    margin-bottom: 1em;
+    border-bottom: 3px dashed #ff4d6d;
+    padding-bottom: 0.4em;
+    font-weight: 700;
+}
+
+/* 🪶 Nhãn và ô nhập */
+label {
+    display: block;
+    font-weight: 600;
+    color: #3b3b3b;
+    margin-bottom: 0.5em;
+    font-size: 0.95em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 0.75em 1em;
+    border: 2px solid #ffd6dc;
+    border-radius: 14px;
+    outline: none;
+    transition: all 0.25s ease-in-out;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    margin-bottom: 1.2em;
+    box-shadow: 0 2px 6px rgba(255, 99, 132, 0.08);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #ff4d6d;
+    box-shadow: 0 0 8px rgba(255, 77, 109, 0.35);
+    transform: scale(1.02);
+}
+
+/* 🍬 Nút bấm */
+button,
+input[type="submit"] {
+    background: linear-gradient(90deg, #ff4d6d, #ff6b81);
+    color: #fff;
+    border: none;
+    padding: 0.8em 1.4em;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    letter-spacing: 0.5px;
+    font-size: 1em;
+    box-shadow: 0 5px 15px rgba(255, 77, 109, 0.25);
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: linear-gradient(90deg, #ff2e53, #ff4d6d);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 77, 109, 0.3);
+}
+
+/* 🍉 Thông báo lỗi / thông tin */
+span {
+    display: block;
+    color: #d62828;
+    font-size: 0.9em;
+    margin-bottom: 0.7em;
+    font-style: italic;
+    letter-spacing: 0.3px;
+}
+
+/* ✨ Tiện ích */
+.pad_top {
+    padding-top: 0.4em;
+}
+.margin_left {
+    margin-left: 0.8em;
+}
